@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+venv/
+.next/
+out/
+build/
+dist/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.gemini/
+
+# Project Data & DBs
+*.db
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/sample_ncr_pm25.csv
+*.npy
+*.parquet
