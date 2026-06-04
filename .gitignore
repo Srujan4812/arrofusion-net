@@ -23,8 +23,10 @@ Thumbs.db
 
 # Project Data & DBs
 *.db
-backend/data/uploads/*
-!backend/data/uploads/.gitkeep
-backend/data/sample_ncr_pm25.csv
+**/data/uploads/*
+!**/data/uploads/.gitkeep
+**/data/sample_ncr_pm25.csv
 *.npy
 *.parquet
+*.xlsx
+*.csv
